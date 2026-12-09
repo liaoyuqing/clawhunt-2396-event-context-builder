@@ -1,0 +1,42 @@
+{
+  "event_title": "2026年第三季度产业沙龙：智能制造与供应链协同发展",
+  "event_type": "沙龙",
+  "start_at": "2026-09-18T14:00:00+08:00",
+  "end_at": "2026-09-18T17:30:00+08:00",
+  "venue_name": "星云商务空间A座多功能厅（虚构）",
+  "capacity": 80,
+  "signup_mode": "会员专享",
+  "fee_text": "会员价 ¥0.00 / 非会员价 ¥199.00（会员免费，非会员199元每位）",
+  "speakers": [
+    {
+      "name": "陈立远",
+      "title": "首席顾问",
+      "org": "海岚产业研究院（虚构）"
+    },
+    {
+      "name": "周敏",
+      "title": "供应链总监",
+      "org": "启明管理学院（虚构）"
+    }
+  ],
+  "target_industries": [
+    {
+      "industry": "智能制造",
+      "company_count": 2
+    },
+    {
+      "industry": "供应链服务",
+      "company_count": 1
+    },
+    {
+      "industry": "工业软件",
+      "company_count": 1
+    }
+  ],
+  "past_stats": {
+    "avg_signups": 72.3,
+    "attendance_rate": "85.1%"
+  },
+  "signup_link_placeholder": "{{signup_link}}",
+  "missing_fields": []
+}

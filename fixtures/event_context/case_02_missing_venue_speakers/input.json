@@ -1,0 +1,48 @@
+{
+  "event": {
+    "event_id": "evt-closed-002",
+    "event_title": "闭门会：新能源供应链风险研判",
+    "event_type": "闭门会",
+    "start_at": "2026-10-22T09:30:00+08:00",
+    "end_at": "2026-10-22T12:00:00+08:00",
+    "venue_name": "",
+    "capacity": 30,
+    "signup_mode": "需审核",
+    "ticket_config": {
+      "tiers": [
+        {
+          "name": "标准票",
+          "price_cents": 0
+        }
+      ],
+      "discount_note": "定向邀请，免费"
+    },
+    "speakers": []
+  },
+  "crm_rows": [
+    {
+      "industry": "新能源",
+      "company_name": "曦光能源（虚构）"
+    },
+    {
+      "industry": "新能源",
+      "company_name": "恒源新材（虚构）"
+    },
+    {
+      "industry": "储能",
+      "company_name": "钒谷储能（虚构）"
+    }
+  ],
+  "past_activities": [
+    {
+      "event_type": "闭门会",
+      "signup_count": 28,
+      "attended_count": 25
+    },
+    {
+      "event_type": "闭门会",
+      "signup_count": 26,
+      "attended_count": 22
+    }
+  ]
+}

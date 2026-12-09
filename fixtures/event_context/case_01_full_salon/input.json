@@ -1,0 +1,72 @@
+{
+  "event": {
+    "event_id": "evt-salon-001",
+    "event_title": "2026年第三季度产业沙龙：智能制造与供应链协同发展",
+    "event_type": "沙龙",
+    "start_at": "2026-09-18T14:00:00+08:00",
+    "end_at": "2026-09-18T17:30:00+08:00",
+    "venue_name": "星云商务空间A座多功能厅（虚构）",
+    "capacity": 80,
+    "signup_mode": "会员专享",
+    "ticket_config": {
+      "tiers": [
+        {
+          "name": "会员价",
+          "price_cents": 0
+        },
+        {
+          "name": "非会员价",
+          "price_cents": 19900
+        }
+      ],
+      "discount_note": "会员免费，非会员199元每位"
+    },
+    "speakers": [
+      {
+        "name": "陈立远",
+        "title": "首席顾问",
+        "org": "海岚产业研究院（虚构）"
+      },
+      {
+        "name": "周敏",
+        "title": "供应链总监",
+        "org": "启明管理学院（虚构）"
+      }
+    ]
+  },
+  "crm_rows": [
+    {
+      "industry": "智能制造",
+      "company_name": "锐行制造（虚构）"
+    },
+    {
+      "industry": "智能制造",
+      "company_name": "启元精工（虚构）"
+    },
+    {
+      "industry": "供应链服务",
+      "company_name": "云程咨询（虚构）"
+    },
+    {
+      "industry": "工业软件",
+      "company_name": "辰光科技（虚构）"
+    }
+  ],
+  "past_activities": [
+    {
+      "event_type": "沙龙",
+      "signup_count": 72,
+      "attended_count": 61
+    },
+    {
+      "event_type": "沙龙",
+      "signup_count": 65,
+      "attended_count": 54
+    },
+    {
+      "event_type": "沙龙",
+      "signup_count": 80,
+      "attended_count": 70
+    }
+  ]
+}

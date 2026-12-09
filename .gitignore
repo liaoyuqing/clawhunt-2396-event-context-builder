@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+.cache/
+*.pyc
+
+# test / coverage artifacts
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/

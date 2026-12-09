@@ -1,0 +1,10 @@
+# AC evidence log generated from real runs
+AC=1 | ITEM=venue_name | EXPECTED=待确认 | MEASURED=待确认 | EVIDENCE=fixtures/event_context/case_02_missing_venue_speakers/expected_output.json
+AC=1 | ITEM=speakers | EXPECTED=待确认 | MEASURED=待确认 | EVIDENCE=fixtures/event_context/case_02_missing_venue_speakers/expected_output.json
+AC=1 | ITEM=missing_fields | EXPECTED=contains venue_name,speakers | MEASURED=['venue_name', 'speakers'] | EVIDENCE=tests/test_missing_fields.py
+AC=2 | ITEM=company_name_hits | EXPECTED=0 | MEASURED=0 | EVIDENCE=tests/test_no_company_names.py
+AC=2 | ITEM=target_industries_keys | EXPECTED={industry, company_count} | MEASURED=['company_count', 'industry'] | EVIDENCE=tests/test_no_company_names.py
+AC=3 | ITEM=fee_text[case_01_full_salon] | EXPECTED=会员价 ¥0.00 / 非会员价 ¥199.00（会员免费，非会员199元每位） | MEASURED=会员价 ¥0.00 / 非会员价 ¥199.00（会员免费，非会员199元每位） | EVIDENCE=tests/test_fee_text.py
+AC=3 | ITEM=fee_text[case_02_missing_venue_speakers] | EXPECTED=标准票 ¥0.00（定向邀请，免费） | MEASURED=标准票 ¥0.00（定向邀请，免费） | EVIDENCE=tests/test_fee_text.py
+AC=3 | ITEM=fee_text[case_03_missing_capacity_fee] | EXPECTED=待确认 | MEASURED=待确认 | EVIDENCE=tests/test_fee_text.py
+AC=4 | ITEM=sample_cases_with_expected_output | EXPECTED=3 | MEASURED=3 | EVIDENCE=tests/test_samples.py

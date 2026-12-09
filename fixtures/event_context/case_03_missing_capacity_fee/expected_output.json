@@ -1,0 +1,36 @@
+{
+  "event_title": "路演：智能硬件创新项目专场",
+  "event_type": "路演",
+  "start_at": "2026-11-05T13:00:00+08:00",
+  "end_at": "2026-11-05T18:00:00+08:00",
+  "venue_name": "云栖国际会议中心B厅（虚构）",
+  "capacity": "待确认",
+  "signup_mode": "公开",
+  "fee_text": "待确认",
+  "speakers": [
+    {
+      "name": "林以恒",
+      "title": "合伙人",
+      "org": "启元资本（虚构）"
+    }
+  ],
+  "target_industries": [
+    {
+      "industry": "智能硬件",
+      "company_count": 2
+    },
+    {
+      "industry": "投资机构",
+      "company_count": 1
+    }
+  ],
+  "past_stats": {
+    "avg_signups": 120.0,
+    "attendance_rate": "79.5%"
+  },
+  "signup_link_placeholder": "{{signup_link}}",
+  "missing_fields": [
+    "capacity",
+    "fee_text"
+  ]
+}

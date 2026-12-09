@@ -1,0 +1,30 @@
+{
+  "event_title": "闭门会：新能源供应链风险研判",
+  "event_type": "闭门会",
+  "start_at": "2026-10-22T09:30:00+08:00",
+  "end_at": "2026-10-22T12:00:00+08:00",
+  "venue_name": "待确认",
+  "capacity": 30,
+  "signup_mode": "需审核",
+  "fee_text": "标准票 ¥0.00（定向邀请，免费）",
+  "speakers": "待确认",
+  "target_industries": [
+    {
+      "industry": "新能源",
+      "company_count": 2
+    },
+    {
+      "industry": "储能",
+      "company_count": 1
+    }
+  ],
+  "past_stats": {
+    "avg_signups": 27.0,
+    "attendance_rate": "87.0%"
+  },
+  "signup_link_placeholder": "{{signup_link}}",
+  "missing_fields": [
+    "venue_name",
+    "speakers"
+  ]
+}

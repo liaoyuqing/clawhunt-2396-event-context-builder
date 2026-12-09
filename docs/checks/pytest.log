@@ -1,0 +1,17 @@
+﻿...........................................                              [100%]
+
+---------- coverage: platform win32, python 3.11.16-final-0 ----------
+Name                              Stmts   Miss  Cover   Missing
+---------------------------------------------------------------
+ops\__init__.py                       0      0   100%
+ops\event_context\__init__.py         2      0   100%
+ops\event_context\builder.py         89     10    89%   45, 52, 61-62, 69-70, 78-79, 102-103
+ops\event_context\format_fee.py      24      4    83%   20, 26-27, 41
+ops\event_context\sources.py         34      3    91%   52, 57, 74
+ops\event_context\stats.py           30      4    87%   18, 39, 45, 50
+ops\event_context\timeutil.py        13      3    77%   21, 25, 28
+ops\event_context\truncate.py        11      2    82%   17, 20
+---------------------------------------------------------------
+TOTAL                               203     26    87%
+
+43 passed in 0.57s
